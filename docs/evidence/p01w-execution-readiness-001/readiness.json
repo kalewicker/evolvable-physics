@@ -1,0 +1,84 @@
+{
+  "admission_sha256": "180ac4461efc0de8d06abfa3a30ff02fdc72bf128770d15abcb1fc23de46abe7",
+  "base_commit": "e85f12529599b5f238293a400e4895cbb0d73d8b",
+  "bundles": {
+    "artifacts/p01o-001": {
+      "bytes": 215277328,
+      "inventory_sha256": "360229fcae6f851e370a22b3017b8283d1119145fa7ee5dcbd99a56a2d900740",
+      "members": 5129,
+      "terminal_file": "artifacts/p01o-001/seal.json",
+      "terminal_sha256": "fa6fb28cefdf3f253227fc1de2096246a9c1bf30bd6c7ce2d1b8deef72fdfd00"
+    },
+    "artifacts/p01q-001": {
+      "bytes": 249303823,
+      "inventory_sha256": "f6818fcc61e4e0dd2deea20545474592064cb5c9730d72ca6fdbbb04cc2737c2",
+      "members": 4962,
+      "terminal_file": "artifacts/p01q-001/seal.json",
+      "terminal_sha256": "eabecddbe5ea1a14d537a56af96a2bd9516bf9dca6d1998137e7cc277df7dcf4"
+    },
+    "artifacts/p01t-002": {
+      "bytes": 676722,
+      "inventory_sha256": "2ee29aa9a3222c88afc11e2fe7fa07d573d0aaa64765c666df0812363cece332",
+      "members": 140,
+      "terminal_file": "artifacts/p01t-002/completion.json",
+      "terminal_sha256": "1c247d4dc5c5c4fc650576cb19b9720e8194a1d95eefd8e3849f0b13c4d354fb"
+    },
+    "artifacts/p01u-001": {
+      "bytes": 2370845,
+      "inventory_sha256": "66c6d30ba9f50f38dd0905e3610a10515256c9478ea7bcb27e83161bcaf0e5fd",
+      "members": 400,
+      "terminal_file": "artifacts/p01u-001/completion.json",
+      "terminal_sha256": "cd1d739ea03edabe88db5a1710bcec0010fefa1d7ed924021446a56967f4d1c3"
+    },
+    "artifacts/p01v-002": {
+      "bytes": 2926180,
+      "inventory_sha256": "1cf332b4b81fc7109c6d9978cd4c628bd01d15e5e1c7332221c39bf96ac350e8",
+      "members": 1553,
+      "terminal_file": "artifacts/p01v-002/completion.json",
+      "terminal_sha256": "855397847dc7ed4d87a988439991282abc09ee73784c623a681ac43006e14637"
+    }
+  },
+  "bytecode_custody_sha256": "010a0d33361db12e355c73c8a82cd47018aec9460aac4322b348ca32ab1c2105",
+  "capability_probe": {
+    "cpu_accounting": "self_plus_reaped_plus_all_cores_live_upper_bound",
+    "cpu_bound_cores": 8,
+    "platform": "darwin",
+    "self_rss_bytes": 141606912
+  },
+  "date": "2026-11-26",
+  "existing_runtime_bytecode_files": 186,
+  "freeze_sha256": "2d0e112137e15b2249d5e597982a308dc5eb8fae87c7e87fc5ca957fe0334349",
+  "host": {
+    "architecture": "arm64",
+    "build": "24G830",
+    "dyld_shared_cache_uuid": "0517ae4831dc30868d85545fef4d70b7",
+    "macos": "15.7.9",
+    "platform": "Darwin"
+  },
+  "inert_identity_chains": 128,
+  "membership_roots": 25,
+  "native_acceptance_rows": 128,
+  "native_reporter_invocations": 0,
+  "native_worker_invocations": 0,
+  "paired_stream_files": 256,
+  "preserved_p01q_failure": true,
+  "prior_public_receipts": 759,
+  "productive_attempt_created": false,
+  "project_bytecode_files_preserved": 141,
+  "registered_requests": 128,
+  "retained_request_bodies_parsed": 0,
+  "review": {
+    "dependencies": 4867,
+    "files": 13457,
+    "schema": "p01w-execution-review-v1",
+    "status": "pass",
+    "world_transitions": 0
+  },
+  "runtime_membership_roots": 3,
+  "schema": "p01w-execution-readiness-receipt-v1",
+  "snapshot_input_bytes": 777780990,
+  "status": "pass",
+  "tested_runtime_files": 3706,
+  "tools": 6,
+  "world_transitions": 0
+}

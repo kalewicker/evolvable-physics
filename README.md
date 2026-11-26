@@ -612,3 +612,8 @@ test builds remain preserved. No retained world ran. Next is the separately
 committed execution freeze and admission. See
 [implementation findings](docs/p01w_implementation_findings.md) and
 [readiness evidence](docs/evidence/p01w-readiness-001/tests_summary.json).
+
+P01w has passed execution readiness for one run over the 128 saved requests.
+The original binaries, prior receipts, tested runtime, and exact launch command
+are pinned in the [execution freeze notes](docs/p01w_execution_freeze_notes.md).
+The productive attempt is pending.

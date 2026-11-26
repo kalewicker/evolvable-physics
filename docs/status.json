@@ -1,7 +1,7 @@
 {
   "schema": "project-status-v1",
-  "date": "2026-10-25",
-  "stage": "P01w_production_pipeline_invented_readiness_complete",
+  "date": "2026-11-26",
+  "stage": "P01w_execution_readiness_complete",
   "p00_admitted": true,
   "admission_scope": "bounded engineering profiles and disclosed fixture panels",
   "admission_receipt": "docs/evidence/p00g-001/p00g_admission_audit.json",
@@ -9,9 +9,8 @@
   "p01_started": true,
   "scientific_status": "untested",
   "next_work": [
-    "Prepare and independently check the full tested P01w source/dependency/tool/binary/input execution freeze and exact command/output admission. Commit/push it before any candidate or world computation. Preserve all original criteria and the single-attempt rule.",
-    "Keep all128 retained requests unchanged. P01w production execution has not started; consumed P01q, its failures and all prior negative/inconclusive results remain immutable.",
-    "The next gate is execution closure/admission only. Capability probes must precede attempt-directory creation; creation consumes the one productive attempt even before a transition. No retry/resume/extension, selection, threshold change, performance claim or E01."
+    "Confirm the published execution freeze, exact host and command, then perform the single registered P01w attempt and independently audit its preserved receipts.",
+    "Creating the registered output consumes the attempt. Use the fixed 128 requests and original limits and criteria. Keep failed, censored and unstarted rows and preserve all earlier outcomes."
   ],
   "p01_preflight_complete": true,
   "full_p01_started": true,
@@ -72,7 +71,7 @@
   "p01f_registration_freeze": "docs/p01f_registration_freeze.json",
   "generator_v2_implemented": true,
   "reachability_witness_runner_implemented": true,
-  "next_work_requires_execution_freeze": true,
+  "next_work_requires_execution_freeze": false,
   "p01f_execution_complete": true,
   "p01f_registration_consumed": true,
   "p01f_reachability_gate_pass": true,
@@ -444,7 +443,7 @@
   "p01w_registration_findings": "docs/p01w_registration_findings.md",
   "p01w_registration_freeze": "docs/p01w_registration_freeze.json",
   "p01w_registration_receipt": "docs/evidence/p01w-registration-001/static_review.json",
-  "p01w_world_execution_admitted": false,
+  "p01w_world_execution_admitted": true,
   "p01w_implementation_complete": true,
   "p01w_invented_controls_pass": true,
   "p01w_implementation_readiness": "docs/p01w_implementation_readiness.json",
@@ -459,5 +458,9 @@
     "invented_pipeline_cells": 128,
     "invented_pipeline_stages": 384,
     "world_transitions": 0
-  }
+  },
+  "p01w_execution_freeze": "docs/p01w_execution_freeze.json",
+  "p01w_execution_admission": "docs/p01w_execution_admission.json",
+  "p01w_execution_readiness_receipt": "docs/evidence/p01w-execution-readiness-001/readiness.json",
+  "p01w_execution_admitted_after_commit_push": true
 }

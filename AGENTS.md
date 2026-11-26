@@ -516,3 +516,20 @@ performance result or increase budgets. Capability probes precede productive out
 creation; creation consumes the single attempt even before a transition. No retry,
 resumption, extension, repair, selection, changed detector/threshold, performance
 assay or E01. Actual behavior is null/not_executed and science remains untested.
+
+## Current next boundary after P01w execution readiness
+
+The P01w execution freeze and admission fix the exact command, environment, and
+output for the one productive attempt. See docs/p01w_execution_freeze_notes.md,
+docs/p01w_execution_admission.json, and the execution readiness receipt. All 128
+request bindings and 256 saved streams, prior seals and receipts, exact native
+binaries, and tested runtime files passed verification. The inert capability probe
+passed. The 141 ignored project bytecode files are preserved outside the import
+tree and the runtime bytecode files remain pinned.
+
+The next milestone is the single admitted campaign and its independent receipt
+audit. Confirm publication, the frozen host and command, and the fresh capability
+probe before output creation. Directory creation consumes the attempt even before
+any transition. Keep every failed, censored, and unstarted case and the original
+criteria and ceilings. Preserve partial outputs and errors. The registered scope
+ends after the attempt and receipt audit, with no resumption or replacement.

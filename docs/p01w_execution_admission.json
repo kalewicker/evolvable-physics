@@ -1,0 +1,39 @@
+{
+  "admitted_output": "artifacts/p01w-001",
+  "argv": [
+    "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+    "-I",
+    "-B",
+    "scripts/p01w_campaign.py",
+    "artifacts/p01w-001"
+  ],
+  "cwd": "/Users/kalewicker/Documents/Playground/causal-alife",
+  "date": "2026-11-26",
+  "e01_authorized": false,
+  "epochs": 128,
+  "execution_freeze_sha256": "2d0e112137e15b2249d5e597982a308dc5eb8fae87c7e87fc5ca957fe0334349",
+  "fixed_laws": 32,
+  "fixed_slots": 128,
+  "host_identity": {
+    "architecture": "arm64",
+    "build": "24G830",
+    "dyld_shared_cache_uuid": "0517ae4831dc30868d85545fef4d70b7",
+    "macos": "15.7.9",
+    "platform": "Darwin"
+  },
+  "keyed_evaluation_admitted": false,
+  "no_retries_or_replacements": true,
+  "output_absolute": "/Users/kalewicker/Documents/Playground/causal-alife/artifacts/p01w-001",
+  "protocol_sha256": "dc563a982eb827e519247aab0b7e7d500bba6fe0cd7d837ffc605dc6fc99e643",
+  "readiness_sha256": "b6f64845de601bcdf3610e4304aacf136f4ec682ac1ea86f418fd6336b9c137a",
+  "ready_after_commit_push": true,
+  "registration_freeze_sha256": "1023ac09c13fa2b0981483dd8c0e574e54bf160437180d42866bb5c3905799ec",
+  "required_environment": {
+    "PATH": "/opt/homebrew/bin:/usr/bin:/bin",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "schema": "p01w-execution-admission-v1",
+  "scientific_status": "untested",
+  "world_execution_admitted": true,
+  "world_transitions_so_far": 0
+}

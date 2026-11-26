@@ -1,0 +1,10 @@
+{
+  "schema": "p01w-execution-readiness-publication-v1",
+  "source": "artifacts/p01w-execution-readiness-001/readiness.json",
+  "sha256": "2a2cc881340be2f628985081c8ab4970f5abfd50ae8286c8df7780ce9956d231",
+  "local_review_scripts": {
+    "p01w_make_freeze.py": "c90ab47304b3544229aab91d91465a025a3707845ce343353fd86c679fbd4b34",
+    "p01w_check_freeze.py": "fff5cd79335aca1127188262ca4c24a96c46d325b215265559c3e4f1efb5cd9c"
+  },
+  "world_transitions": 0
+}

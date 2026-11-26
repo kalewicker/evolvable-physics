@@ -3035,6 +3035,14 @@
     {
       "file": "docs/evidence/p01w-readiness-001/tests_summary.json",
       "sha256": "b3dfc7ebb4bce2402ae3c1a64414b4913ec337699b7950be3ce0cfb31d1af1fb"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-readiness-001/publication_context.json",
+      "sha256": "39ee5951596cc941ef073c54954545be5bad3b200f346c230bc3e52dd6adb39a"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-readiness-001/readiness.json",
+      "sha256": "2a2cc881340be2f628985081c8ab4970f5abfd50ae8286c8df7780ce9956d231"
     }
   ],
   "note": "Original sealed receipts and logs; raw trace/checkpoint/source bundles are not included.",
