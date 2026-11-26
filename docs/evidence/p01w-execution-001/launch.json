@@ -1,0 +1,28 @@
+{
+  "admission_commit": "a220563a841a0faac6314ec51bb9fd45bfe89641",
+  "argv": [
+    "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+    "-I",
+    "-B",
+    "scripts/p01w_campaign.py",
+    "artifacts/p01w-001"
+  ],
+  "attempt_created": true,
+  "cwd": "/Users/kalewicker/Documents/Playground/causal-alife",
+  "elapsed_wall_seconds": 11.238221040926874,
+  "environment": {
+    "PATH": "/opt/homebrew/bin:/usr/bin:/bin",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "host": {
+    "architecture": "arm64",
+    "build": "24G830",
+    "dyld_shared_cache_uuid": "0517ae4831dc30868d85545fef4d70b7",
+    "macos": "15.7.9",
+    "platform": "Darwin"
+  },
+  "returncode": 1,
+  "schema": "p01w-launch-receipt-v1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "ad3e2a93c60e4148ccc38b227440bcc2d2baec82e7254b2ca7b6fd02a187631c"
+}

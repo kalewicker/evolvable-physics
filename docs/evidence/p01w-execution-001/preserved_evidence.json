@@ -1,0 +1,53 @@
+{
+  "campaign_audit_first_error": "stage launch/reap counts",
+  "campaign_audit_pass": false,
+  "complete_cell": {
+    "full_horizon_ap": "not_supported",
+    "full_horizon_counts": {
+      "additional_structural_funding": 4,
+      "births": 3,
+      "cleanup_events": 0,
+      "descendant_construction": 0,
+      "ordered_branch": 0,
+      "orphaning": 0,
+      "recycling": 0,
+      "visibility": 0,
+      "visible_birth_recycle_ids": 0
+    },
+    "independent_events_pass": true,
+    "initial": 0,
+    "observed_epochs": 128,
+    "observed_events": 19,
+    "proposal": 6000,
+    "slot": 0
+  },
+  "failed_cell": {
+    "final_newline_present": true,
+    "first_error": "PermissionError(1, 'Operation not permitted')",
+    "guard_receipt_present": false,
+    "slot": 1,
+    "stage": "native",
+    "stderr_bytes": 0,
+    "stdout_bytes": 976535,
+    "stdout_newlines": 128,
+    "stdout_sha256": "f8a100b75370a142f677cb974205c3888c85cf4113bd030c4d54598b84b15b8d",
+    "verified_epochs": null,
+    "verified_events": null,
+    "work_terminal_state": "unresolved_at_closeout"
+  },
+  "inventory_entries": 18353,
+  "launches": 4,
+  "recorded_reaps": 3,
+  "schema": "p01w-preserved-evidence-check-v1",
+  "seal_sha256": "806229e962bf297ec999db3679cf70b3e23c6d2cf89eaa6afa494744099cde97",
+  "sealed_bytes": 788200993,
+  "sealed_files": 18355,
+  "stage_guards_retained": 3,
+  "status": "pass_for_listed_checks_only",
+  "status_counts": {
+    "complete": 1,
+    "failed": 1,
+    "unstarted": 126
+  },
+  "world_execution_or_replay_by_this_check": false
+}

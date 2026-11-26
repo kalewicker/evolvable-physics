@@ -1,0 +1,72 @@
+{
+  "schema": "p01w-execution-closeout-v1",
+  "date": "2026-11-26",
+  "attempt": "artifacts/p01w-001",
+  "admission_commit": "a220563a841a0faac6314ec51bb9fd45bfe89641",
+  "registration_consumed": true,
+  "terminal_seal_sha256": "806229e962bf297ec999db3679cf70b3e23c6d2cf89eaa6afa494744099cde97",
+  "status_counts": {
+    "complete": 1,
+    "failed": 1,
+    "unstarted": 126
+  },
+  "engineering_gate_pass": false,
+  "mechanism_gate_pass": false,
+  "mechanism_eligible_trajectories": 1,
+  "continuation_gate_pass": false,
+  "mechanism_scope": "one verified full horizon",
+  "panel_behavioral_outcomes": null,
+  "panel_behavioral_missing_reason": "incomplete_campaign",
+  "first_error": "PermissionError(1, 'Operation not permitted')",
+  "closeout_errors": [],
+  "verified_full_horizon_epochs": 128,
+  "registered_audit": {
+    "status": "fail",
+    "exit_code": 1,
+    "first_error": "stage launch/reap counts",
+    "stderr_sha256": "80a9ffa154f33c110b4d0c25e53b38af530e3cd152e011fd4072a51279606234",
+    "pass_receipt_emitted": false
+  },
+  "supplemental_check_status": "pass_for_listed_checks_only",
+  "process_lookup_after_exit": {
+    "returncode": 1,
+    "matching_worker_found": false
+  },
+  "usage_after_closeout": {
+    "artifact_bytes": 788200993,
+    "controller_and_reaped_cpu_seconds": 5.012314,
+    "failed_stage_cpu_upper_seconds": 0.2770429998636246,
+    "live_cpu_upper_seconds": 0,
+    "total_process_cpu_seconds": 5.2893569998636245,
+    "wall_seconds": 7.423717541620135
+  },
+  "copies": {
+    "manifest.json": {
+      "source": "artifacts/p01w-001/manifest.json",
+      "sha256": "cca398ff31e1959f7bffe38523da3030015070992cf47159a27c06c074934a19"
+    },
+    "seal.json": {
+      "source": "artifacts/p01w-001/seal.json",
+      "sha256": "806229e962bf297ec999db3679cf70b3e23c6d2cf89eaa6afa494744099cde97"
+    },
+    "launch.json": {
+      "source": "artifacts/p01w-launch-001/launch.json",
+      "sha256": "f141b37958dddc697ecde2441291ccf20d2794b595b9fc20360d867697f30ed3"
+    },
+    "launch_stdout.json": {
+      "source": "artifacts/p01w-launch-001/stdout.log",
+      "sha256": "ad3e2a93c60e4148ccc38b227440bcc2d2baec82e7254b2ca7b6fd02a187631c"
+    },
+    "audit_stderr.log": {
+      "source": "artifacts/p01w-launch-001/audit.stderr.log",
+      "sha256": "80a9ffa154f33c110b4d0c25e53b38af530e3cd152e011fd4072a51279606234"
+    },
+    "preserved_evidence.json": {
+      "source": "artifacts/p01w-launch-001/preserved_evidence.json",
+      "sha256": "35992372147fa15db772534896955308243e9d3edac6c965baa383aa8927ce3a"
+    }
+  },
+  "local_closeout_checker_sha256": "8806e22fccf4e8386d0b29df50a38ed73529bc59d92a8e7b91c789c100054b26",
+  "scientific_status": "untested",
+  "e01_authorized": false
+}

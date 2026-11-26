@@ -3043,6 +3043,34 @@
     {
       "file": "docs/evidence/p01w-execution-readiness-001/readiness.json",
       "sha256": "2a2cc881340be2f628985081c8ab4970f5abfd50ae8286c8df7780ce9956d231"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/audit_stderr.log",
+      "sha256": "80a9ffa154f33c110b4d0c25e53b38af530e3cd152e011fd4072a51279606234"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/closeout.json",
+      "sha256": "76934284162188bd3b4321365c9534ac93080075e06a5af82dfec904340f864d"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/launch.json",
+      "sha256": "f141b37958dddc697ecde2441291ccf20d2794b595b9fc20360d867697f30ed3"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/launch_stdout.json",
+      "sha256": "ad3e2a93c60e4148ccc38b227440bcc2d2baec82e7254b2ca7b6fd02a187631c"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/manifest.json",
+      "sha256": "cca398ff31e1959f7bffe38523da3030015070992cf47159a27c06c074934a19"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/preserved_evidence.json",
+      "sha256": "35992372147fa15db772534896955308243e9d3edac6c965baa383aa8927ce3a"
+    },
+    {
+      "file": "docs/evidence/p01w-execution-001/seal.json",
+      "sha256": "806229e962bf297ec999db3679cf70b3e23c6d2cf89eaa6afa494744099cde97"
     }
   ],
   "note": "Original sealed receipts and logs; raw trace/checkpoint/source bundles are not included.",

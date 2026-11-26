@@ -617,3 +617,8 @@ P01w has passed execution readiness for one run over the 128 saved requests.
 The original binaries, prior receipts, tested runtime, and exact launch command
 are pinned in the [execution freeze notes](docs/p01w_execution_freeze_notes.md).
 The productive attempt is pending.
+
+P01w's one registered campaign is closed. One cell completed, one failed during
+its native stage, and 126 remained unstarted. The registered receipt audit failed
+launch and reap reconciliation. The sealed bundle and surviving cell evidence
+are documented in the [execution findings](docs/p01w_execution_findings.md).

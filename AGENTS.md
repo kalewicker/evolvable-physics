@@ -533,3 +533,17 @@ probe before output creation. Directory creation consumes the attempt even befor
 any transition. Keep every failed, censored, and unstarted case and the original
 criteria and ceilings. Preserve partial outputs and errors. The registered scope
 ends after the attempt and receipt audit, with no resumption or replacement.
+
+## Current next boundary after P01w execution
+
+The single P01w attempt is consumed and sealed. One cell completed 128 epochs,
+one failed during its native stage, and 126 remained unstarted. The registered
+independent audit failed launch/reap accounting. Preserve the stage permission
+error, four launches with three recorded reaps, the stream and missing guard
+receipt, the failed independent audit, and every original cell status. A read-only
+check verified retained inventory and completed-cell receipts. See
+`docs/p01w_execution_findings.md` and `docs/p01w_closure.json`.
+
+The next milestone is separate registration of a read-only infrastructure
+and receipt diagnosis. Preserve the original gates and prefix results. No retry,
+resumption, extension, input repair, selection, or replacement is admitted.

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/kalewicker/Documents/Playground/causal-alife/scripts/audit_p01w_receipts.py", line 240, in <module>
+    start=time.monotonic();result=verify(Path(sys.argv[1]));target=Path(sys.argv[2]);target.mkdir(exist_ok=False)
+                                  ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/kalewicker/Documents/Playground/causal-alife/scripts/audit_p01w_receipts.py", line 204, in verify
+    need(counts['launches']==counts['reaped']==physical_stages,'stage launch/reap counts')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kalewicker/Documents/Playground/causal-alife/scripts/audit_p01w_receipts.py", line 17, in need
+    if not ok:raise ValueError(why)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: stage launch/reap counts

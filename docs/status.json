@@ -1,7 +1,7 @@
 {
   "schema": "project-status-v1",
   "date": "2026-11-26",
-  "stage": "P01w_execution_readiness_complete",
+  "stage": "P01w_execution_consumed_engineering_gate_failed",
   "p00_admitted": true,
   "admission_scope": "bounded engineering profiles and disclosed fixture panels",
   "admission_receipt": "docs/evidence/p00g-001/p00g_admission_audit.json",
@@ -9,8 +9,8 @@
   "p01_started": true,
   "scientific_status": "untested",
   "next_work": [
-    "Confirm the published execution freeze, exact host and command, then perform the single registered P01w attempt and independently audit its preserved receipts.",
-    "Creating the registered output consumes the attempt. Use the fixed 128 requests and original limits and criteria. Keep failed, censored and unstarted rows and preserve all earlier outcomes."
+    "Separately register a read-only diagnosis of the stage permission error and missing guard/reap receipt.",
+    "Preserve the consumed attempt, independently checked inventory, failed registered audit, and all incomplete rows."
   ],
   "p01_preflight_complete": true,
   "full_p01_started": true,
@@ -431,19 +431,19 @@
     "world_transitions": 0,
     "native_worker_invocations": 0
   },
-  "p01w_behavioral_missing_reason": "not_executed",
+  "p01w_behavioral_missing_reason": "incomplete_campaign",
   "p01w_behavioral_outcomes": null,
   "p01w_campaign_plan": "docs/p01w_campaign_plan.md",
-  "p01w_execution_started": false,
+  "p01w_execution_started": true,
   "p01w_implementation_admitted_after_commit_push": true,
   "p01w_implementation_started": true,
   "p01w_protocol": "docs/p01w_protocol.json",
   "p01w_registration_complete": true,
-  "p01w_registration_consumed": false,
+  "p01w_registration_consumed": true,
   "p01w_registration_findings": "docs/p01w_registration_findings.md",
   "p01w_registration_freeze": "docs/p01w_registration_freeze.json",
   "p01w_registration_receipt": "docs/evidence/p01w-registration-001/static_review.json",
-  "p01w_world_execution_admitted": true,
+  "p01w_world_execution_admitted": false,
   "p01w_implementation_complete": true,
   "p01w_invented_controls_pass": true,
   "p01w_implementation_readiness": "docs/p01w_implementation_readiness.json",
@@ -462,5 +462,24 @@
   "p01w_execution_freeze": "docs/p01w_execution_freeze.json",
   "p01w_execution_admission": "docs/p01w_execution_admission.json",
   "p01w_execution_readiness_receipt": "docs/evidence/p01w-execution-readiness-001/readiness.json",
-  "p01w_execution_admitted_after_commit_push": true
+  "p01w_execution_admitted_after_commit_push": false,
+  "p01w_execution_complete": true,
+  "p01w_engineering_gate_pass": false,
+  "p01w_mechanism_gate_pass": false,
+  "p01w_mechanism_eligible_trajectories": 1,
+  "p01w_continuation_gate_pass": false,
+  "p01w_registered_audit_pass": false,
+  "p01w_execution_findings": "docs/p01w_execution_findings.md",
+  "p01w_closure": "docs/p01w_closure.json",
+  "p01w_execution_closeout": "docs/evidence/p01w-execution-001/closeout.json",
+  "p01w_execution_outcomes": {
+    "registered": 128,
+    "complete": 1,
+    "failed": 1,
+    "unstarted": 126,
+    "verified_full_horizon_epochs": 128,
+    "verified_full_horizon_events": 19,
+    "physical_launches": 4,
+    "recorded_reaps": 3
+  }
 }
